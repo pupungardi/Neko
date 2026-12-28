@@ -22,3 +22,15 @@ deploy/deploy.env
 
 # deploy guides stay on the maintainer’s machine
 DEPLOY*.md
+
+# local build artifacts and logs
+build-output/
+apps/mobile/dist/
+apps/mobile/android/
+apps/mobile/ios/
+.expo/
+*.apk
+*.aab
+*.ipa
+*.log
+*.tsbuildinfo

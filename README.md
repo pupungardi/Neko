@@ -9,7 +9,7 @@ This repository is based on the upstream GetFoss monorepo (source: [`nitheeshdr/
 | Platform | Status | Notes |
 |---|---|---|
 | **Web** | ✅ Built and verified | Next.js 16 production build (`.next`). Runs at `http://localhost:3000`. Works in desktop and mobile browsers on Windows, macOS and Linux, and includes a PWA manifest. |
-| **Android** | ✅ Built (APK) | `getfoss-2.4.9.apk` (about 55 MB), built by the upstream `Android APK` GitHub Actions workflow. Attached to this repository's Releases (or the workflow run artifact). It is signed with Expo's debug key, so it is for testing/sideloading only. |
+| **Android** | ✅ Built (APK) | `getfoss-2.4.9.apk` (about 55 MB), built by the upstream `Android APK` GitHub Actions workflow. Download it from the [v2.4.9 release](https://github.com/pupungardi/Neko/releases/tag/v2.4.9) (or the workflow run artifact). It is signed with Expo's debug key, so it is for testing/sideloading only. |
 | **iOS** | ⚠️ Source ready, native build not produced | The Expo app contains the iOS target. Building an `.ipa` needs macOS with Xcode or EAS Build plus an Apple Developer account; it cannot be compiled on Windows. |
 | **Windows** | 🌐 Via web only | GetFoss does not ship a native Windows desktop app. Use the web app (installable as a PWA in Chromium/Edge). |
 | **macOS** | 🌐 Via web only | Same as Windows — no native desktop target in the GetFoss repository. |
@@ -80,7 +80,7 @@ Copy `apps/web/.env.example` to `apps/web/.env.local`. The full list of optional
 ## Build artifacts
 
 - Web: `.next/` in `apps/web` after `npm run build`.
-- Android: `getfoss-2.4.9.apk` (also kept at `build-output/android/getfoss-2.4.9.apk` locally).
+- Android: `getfoss-2.4.9.apk` — attached to the [v2.4.9 release](https://github.com/pupungardi/Neko/releases/tag/v2.4.9) and kept at `build-output/android/getfoss-2.4.9.apk` locally (git-ignored).
 - iOS / desktop: not produced (see table above).
 
 ## Upstream and license

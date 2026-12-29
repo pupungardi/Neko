@@ -4,6 +4,16 @@ Neko is a copy of **[GetFoss](https://github.com/nitheeshdr/getfoss)** — the o
 
 This repository is based on the upstream GetFoss monorepo (source: [`nitheeshdr/getfoss`](https://github.com/nitheeshdr/getfoss), fork: [`pupungardi/getfoss`](https://github.com/pupungardi/getfoss)) and adds build notes and release artifacts.
 
+## Neko Stream app (Web)
+
+The **Neko Stream** streaming app (a rebranded build of NuvioTV Web, v0.3.35) is distributed as `neko-stream-web-0.3.35.zip` in the [v2.4.9 release](https://github.com/pupungardi/Neko/releases/tag/v2.4.9). It is not part of the GetFoss source tree above.
+
+1. Download and extract the zip.
+2. From the `neko-web` folder, serve it statically: `npx serve .` or `python -m http.server 8080`.
+3. Open the printed URL in a browser (do not open `index.html` via `file://`).
+
+Tizen (`.wgt`), webOS (`.ipk`) and desktop installer packages are not included in that zip.
+
 ## What is actually built
 
 | Platform | Status | Notes |
@@ -81,6 +91,7 @@ Copy `apps/web/.env.example` to `apps/web/.env.local`. The full list of optional
 
 - Web: `.next/` in `apps/web` after `npm run build`.
 - Android: `getfoss-2.4.9.apk` — attached to the [v2.4.9 release](https://github.com/pupungardi/Neko/releases/tag/v2.4.9) and kept at `build-output/android/getfoss-2.4.9.apk` locally (git-ignored).
+- Neko Stream (Web): `neko-stream-web-0.3.35.zip` — attached to the [v2.4.9 release](https://github.com/pupungardi/Neko/releases/tag/v2.4.9) and kept at `build-output/neko/neko-stream-web-0.3.35.zip` locally (git-ignored). Built from the rebranded NuvioTV Web source.
 - Mobile JS bundles (Android + iOS): `apps/mobile/dist` after `cd apps/mobile && npx expo export --platform android --platform ios` (git-ignored; Android 4.6 MB, iOS 4.3 MB Hermes bundles).
 - iOS native app (`.ipa`) / desktop: not produced (see table above).
 
